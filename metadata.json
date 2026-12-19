@@ -1,0 +1,6 @@
+{
+  "name": "Library Management System",
+  "description": "An academic library management application for cataloging books, registering members, issuing and returning loans, searching inventory, and browsing complete Flutter and Dart SQLite source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
